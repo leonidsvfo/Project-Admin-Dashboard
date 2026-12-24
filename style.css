@@ -1,0 +1,92 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  border: 1px solid black;
+}
+
+*:not(dialog) {
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+#root, #__next {
+  isolation: isolate;
+}
+
+
+body {
+    display: grid;
+    grid-template: repeat(12, 1fr) / repeat(12, 1fr);
+    width: 100vw;
+    height: 100vh;
+    background-color: rgb(234, 234, 234);
+}
+
+header {
+    display: grid;
+    grid-column: 4 / 13 ;
+    grid-row: 1/ 4;
+}
+
+search {
+    display: flex;
+    justify-content: center;
+}
+
+aside {
+    background-color: rgb(75, 183, 255);
+    grid-column: 1 / 4;
+    grid-row: 1 / -1;
+}
+
+main {
+    margin: 30px;
+    display: grid;
+    grid-template: repeat(9 , 1fr)/ repeat(10, 1fr);
+    grid-column: 4 / -1;
+    grid-row: 4 / -1;
+    gap: 30px;
+}
+
+article {
+    grid-column: span 4;
+    grid-row: span 3;
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+}
+
+card {
+    grid-row: 1/ -1;
+    grid-column: 9/11;
+    border-radius: 10px;
+
+}
